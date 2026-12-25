@@ -1,0 +1,11 @@
+node_modules/
+dist/
+coverage/
+.vite/
+*.log
+.idea/
+.vscode/
+.DS_Store
+.env
+.env.local
+.env.*.local

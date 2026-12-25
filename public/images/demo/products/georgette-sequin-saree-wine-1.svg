@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="Georgette Sequin Saree - Wine">
+  <title>Georgette Sequin Saree - Wine</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#faf7f3"/><stop offset="1" stop-color="#e7d7dc"/>
+    </linearGradient>
+    <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.6" fill="#4c1326" opacity="0.14"/>
+    </pattern>
+    
+    <linearGradient id="prod" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9d596f"/><stop offset="0.52" stop-color="#7a1f3d"/><stop offset="1" stop-color="#621931"/>
+    </linearGradient>
+    <linearGradient id="prod2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#bf93a2"/><stop offset="1" stop-color="#751e3b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <rect width="800" height="800" fill="url(#dots)"/>
+  <circle cx="400" cy="372" r="296" fill="#ffffff" opacity="0.62"/>
+  <circle cx="400" cy="372" r="296" fill="none" stroke="#4c1326" stroke-width="2.5" opacity="0.16"/>
+  <circle cx="400" cy="372" r="338" fill="none" stroke="#4c1326" stroke-width="2" stroke-dasharray="4 16" opacity="0.2"/>
+  <circle cx="128" cy="140" r="76" fill="#7a1f3d" opacity="0.14"/>
+  <circle cx="682" cy="646" r="112" fill="#7a1f3d" opacity="0.12"/>
+  <ellipse cx="400" cy="672" rx="156" ry="15" fill="#4c1326" opacity="0.09"/>
+  
+    <g fill="#7a1f3d" opacity="0.5">
+      <path d="M 648 128 l 8 20 20 8 -20 8 -8 20 -8 -20 -20 -8 20 -8 z"/>
+      <path d="M 102 618 l 5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5 z" opacity="0.7"/>
+    </g>
+  <g transform="translate(400 390)">
+    <path d="M -52 -184 Q 0 -204 52 -184 L 70 -100 Q 0 -80 -70 -100 Z" fill="url(#prod2)" stroke="#4c1326" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M -28 -186 Q 0 -160 28 -186" fill="none" stroke="#4c1326" stroke-width="4" stroke-linecap="round"/>
+    <path d="M -46 -188 Q -134 -156 -176 -66 Q -206 24 -194 152 L -124 172 Q -134 72 -102 -22 Q -78 -90 -30 -174 Z"
+          fill="url(#prod2)" stroke="#4c1326" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M -62 -172 Q -132 -134 -162 -50 Q -184 40 -174 144" fill="none" stroke="#F2D488" stroke-width="7" opacity="0.9"/>
+    <path d="M -44 -170 Q -110 -138 -136 -54 Q -156 34 -148 150" fill="none" stroke="#4c1326" stroke-width="2.5" opacity="0.35" stroke-dasharray="7 8"/>
+    <path d="M -68 -92 Q -130 46 -152 188 Q 0 210 152 188 Q 130 46 68 -92 Z"
+          fill="url(#prod)" stroke="#4c1326" stroke-width="5" stroke-linejoin="round"/>
+    <rect x="-72" y="-104" width="144" height="22" rx="10" fill="#F2D488" stroke="#4c1326" stroke-width="3.5"/>
+    <path d="M -14 -74 Q -44 56 -62 190 M 12 -76 Q 12 64 6 196 M 38 -74 Q 60 56 78 190" fill="none" stroke="#4c1326" stroke-width="3" opacity="0.42"/>
+    <path d="M -150 168 Q 0 190 150 168" fill="none" stroke="#F2D488" stroke-width="11" opacity="0.92"/>
+    <path d="M -136 150 Q 0 170 136 150" fill="none" stroke="#F2D488" stroke-width="3.5" opacity="0.8"/>
+    <path d="M 54 -182 Q 14 -136 -34 -78 Q -60 -42 -72 -20 L -30 0 Q 10 -54 42 -112 Q 74 -144 80 -168 Z"
+          fill="url(#prod2)" stroke="#4c1326" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M 56 -164 Q 20 -122 -20 -68 Q -42 -36 -54 -22" fill="none" stroke="#F2D488" stroke-width="5" opacity="0.9"/>
+    <circle cx="-146" cy="60" r="5" fill="#F2D488" opacity="0.85"/><circle cx="-160" cy="108" r="5" fill="#F2D488" opacity="0.85"/><circle cx="-170" cy="18" r="5" fill="#F2D488" opacity="0.85"/><circle cx="-132" cy="-20" r="5" fill="#F2D488" opacity="0.85"/>
+    <circle cx="-78" cy="40" r="4" fill="#F2D488" opacity="0.85"/><circle cx="-92" cy="80" r="4" fill="#F2D488" opacity="0.85"/><circle cx="-106" cy="120" r="4" fill="#F2D488" opacity="0.85"/><circle cx="84" cy="40" r="4" fill="#F2D488" opacity="0.85"/><circle cx="98" cy="80" r="4" fill="#F2D488" opacity="0.85"/><circle cx="112" cy="120" r="4" fill="#F2D488" opacity="0.85"/>
+  </g>
+</svg>

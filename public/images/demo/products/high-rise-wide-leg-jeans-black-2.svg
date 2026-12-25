@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="High-Rise Wide Leg Jeans - Black">
+  <title>High-Rise Wide Leg Jeans - Black</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#faf7f3"/><stop offset="1" stop-color="#d7d8d9"/>
+    </linearGradient>
+    <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.6" fill="#15161a" opacity="0.14"/>
+    </pattern>
+    
+    <linearGradient id="prod" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5b5d61"/><stop offset="0.52" stop-color="#22242a"/><stop offset="1" stop-color="#1b1d22"/>
+    </linearGradient>
+    <linearGradient id="prod2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#959699"/><stop offset="1" stop-color="#212328"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <rect width="800" height="800" fill="url(#dots)"/>
+  <circle cx="400" cy="372" r="296" fill="#ffffff" opacity="0.62"/>
+  <circle cx="400" cy="372" r="296" fill="none" stroke="#15161a" stroke-width="2.5" opacity="0.16"/>
+  <circle cx="400" cy="372" r="338" fill="none" stroke="#15161a" stroke-width="2" stroke-dasharray="4 16" opacity="0.2"/>
+  <circle cx="128" cy="140" r="76" fill="#22242a" opacity="0.14"/>
+  <circle cx="682" cy="646" r="112" fill="#22242a" opacity="0.12"/>
+  <ellipse cx="400" cy="672" rx="156" ry="15" fill="#15161a" opacity="0.09"/>
+  
+    <g transform="translate(662 138)">
+      <circle cx="5" cy="8" r="54" fill="#0f172a" opacity="0.12"/>
+      <circle cx="0" cy="0" r="54" fill="#ffffff"/>
+      <circle cx="0" cy="0" r="43" fill="#22242a" stroke="#15161a" stroke-width="3"/>
+      <ellipse cx="-13" cy="-15" rx="17" ry="10" fill="#ffffff" opacity="0.3" transform="rotate(-30 -13 -15)"/>
+    </g>
+  <g transform="translate(382 392) rotate(-6) scale(1.04)">
+    <path d="M -78 -186 H 78 L 96 -56 Q 126 70 132 190 H 22 Q 18 50 6 -30 Q 0 -46 -6 -30 Q -18 50 -22 190 H -132 Q -126 70 -96 -56 Z"
+          fill="url(#prod)" stroke="#15161a" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M -78 -186 H 78 V -158 H -78 Z" fill="#292929" opacity="0.22"/>
+    <path d="M -78 -158 H 78 M -76 -168 H 76" stroke="#15161a" stroke-width="3" opacity="0.55"/>
+    <rect x="-70" y="-190" width="8" height="30" rx="3" fill="none" stroke="#15161a" stroke-width="3" opacity="0.55"/><rect x="-38" y="-190" width="8" height="30" rx="3" fill="none" stroke="#15161a" stroke-width="3" opacity="0.55"/><rect x="30" y="-190" width="8" height="30" rx="3" fill="none" stroke="#15161a" stroke-width="3" opacity="0.55"/><rect x="62" y="-190" width="8" height="30" rx="3" fill="none" stroke="#15161a" stroke-width="3" opacity="0.55"/>
+    <circle cx="0" cy="-170" r="7" fill="#F2D488" stroke="#15161a" stroke-width="2.5"/>
+    <path d="M 0 -158 V -40 Q 0 -33 -6 -30" fill="none" stroke="#15161a" stroke-width="3" opacity="0.6"/>
+    <path d="M -70 -156 Q -58 -126 -30 -128 M 70 -156 Q 58 -126 30 -128" fill="none" stroke="#15161a" stroke-width="3" opacity="0.45"/>
+    <path d="M -118 70 Q -92 104 -100 174 M 118 70 Q 92 104 100 174" fill="none" stroke="#15161a" stroke-width="3" opacity="0.25" stroke-dasharray="8 7"/>
+    <path d="M -124 182 H -24 M 24 182 H 124" stroke="#F2D488" stroke-width="4" opacity="0.6" stroke-dasharray="8 6"/>
+  </g>
+</svg>

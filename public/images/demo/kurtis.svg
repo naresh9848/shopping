@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="Kurtis">
+  <title>Kurtis</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9a3412"/><stop offset="1" stop-color="#d97706"/>
+    </linearGradient>
+    <pattern id="dots" width="34" height="34" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.8" fill="#ffffff" opacity="0.18"/>
+    </pattern>
+    
+    <linearGradient id="prod" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d29658"/><stop offset="0.52" stop-color="#c2711d"/><stop offset="1" stop-color="#9b5a17"/>
+    </linearGradient>
+    <linearGradient id="prod2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e2bb93"/><stop offset="1" stop-color="#ba6c1c"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <rect width="800" height="800" fill="url(#dots)"/>
+  <circle cx="686" cy="110" r="150" fill="#ffffff" opacity="0.08"/>
+  <circle cx="104" cy="690" r="190" fill="#000000" opacity="0.1"/>
+  <circle cx="400" cy="338" r="248" fill="#ffffff" opacity="0.9"/>
+  <circle cx="400" cy="338" r="248" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.5"/>
+  <g transform="translate(400 350) scale(0.56)">
+    <path d="M -58 -178 Q 0 -198 58 -178 L 118 -128 L 146 -40 L 102 -22 L 82 -86 L 88 46 L 108 182 Q 0 204 -108 182 L -88 46 L -82 -86 L -102 -22 L -146 -40 L -118 -128 Z"
+          fill="url(#prod)" stroke="#784612" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M -34 -180 Q 0 -144 34 -180" fill="none" stroke="#784612" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 0 -150 V 192" stroke="#784612" stroke-width="2.5" opacity="0.35"/>
+    <circle cx="0" cy="-132" r="4" fill="#F2D488" opacity="0.9"/><circle cx="0" cy="-104" r="4" fill="#F2D488" opacity="0.9"/><circle cx="0" cy="-76" r="4" fill="#F2D488" opacity="0.9"/><circle cx="0" cy="-48" r="4" fill="#F2D488" opacity="0.9"/><circle cx="0" cy="-20" r="4" fill="#F2D488" opacity="0.9"/><circle cx="0" cy="8" r="4" fill="#F2D488" opacity="0.9"/><circle cx="0" cy="36" r="4" fill="#F2D488" opacity="0.9"/><circle cx="0" cy="64" r="4" fill="#F2D488" opacity="0.9"/><circle cx="0" cy="92" r="4" fill="#F2D488" opacity="0.9"/><circle cx="0" cy="120" r="4" fill="#F2D488" opacity="0.9"/><circle cx="0" cy="148" r="4" fill="#F2D488" opacity="0.9"/><circle cx="0" cy="172" r="4" fill="#F2D488" opacity="0.9"/>
+    <path d="M -86 46 Q -94 110 -102 164 M 86 46 Q 94 110 102 164" fill="none" stroke="#784612" stroke-width="3" opacity="0.4"/>
+    <path d="M -104 168 Q 0 188 104 168" fill="none" stroke="#F2D488" stroke-width="7" opacity="0.85"/>
+    <path d="M -152 -44 L -106 -29 M 106 -29 L 152 -44" stroke="#F2D488" stroke-width="6" opacity="0.85"/>
+    
+      <g transform="translate(-54 118)" fill="#F2D488" opacity="0.72">
+        <circle cx="0" cy="-5" r="4"/><circle cx="5" cy="0" r="4"/><circle cx="0" cy="5" r="4"/>
+        <circle cx="-5" cy="0" r="4"/><circle cx="0" cy="0" r="2.6" fill="#784612"/>
+      </g>
+      <g transform="translate(44 140)" fill="#F2D488" opacity="0.72">
+        <circle cx="0" cy="-5" r="4"/><circle cx="5" cy="0" r="4"/><circle cx="0" cy="5" r="4"/>
+        <circle cx="-5" cy="0" r="4"/><circle cx="0" cy="0" r="2.6" fill="#784612"/>
+      </g>
+      <g transform="translate(-18 164)" fill="#F2D488" opacity="0.72">
+        <circle cx="0" cy="-5" r="4"/><circle cx="5" cy="0" r="4"/><circle cx="0" cy="5" r="4"/>
+        <circle cx="-5" cy="0" r="4"/><circle cx="0" cy="0" r="2.6" fill="#784612"/>
+      </g>
+      <g transform="translate(68 74)" fill="#F2D488" opacity="0.72">
+        <circle cx="0" cy="-5" r="4"/><circle cx="5" cy="0" r="4"/><circle cx="0" cy="5" r="4"/>
+        <circle cx="-5" cy="0" r="4"/><circle cx="0" cy="0" r="2.6" fill="#784612"/>
+      </g>
+      <g transform="translate(-66 48)" fill="#F2D488" opacity="0.72">
+        <circle cx="0" cy="-5" r="4"/><circle cx="5" cy="0" r="4"/><circle cx="0" cy="5" r="4"/>
+        <circle cx="-5" cy="0" r="4"/><circle cx="0" cy="0" r="2.6" fill="#784612"/>
+      </g>
+      <g transform="translate(28 100)" fill="#F2D488" opacity="0.72">
+        <circle cx="0" cy="-5" r="4"/><circle cx="5" cy="0" r="4"/><circle cx="0" cy="5" r="4"/>
+        <circle cx="-5" cy="0" r="4"/><circle cx="0" cy="0" r="2.6" fill="#784612"/>
+      </g>
+      <g transform="translate(-36 -24)" fill="#F2D488" opacity="0.72">
+        <circle cx="0" cy="-5" r="4"/><circle cx="5" cy="0" r="4"/><circle cx="0" cy="5" r="4"/>
+        <circle cx="-5" cy="0" r="4"/><circle cx="0" cy="0" r="2.6" fill="#784612"/>
+      </g>
+      <g transform="translate(42 -44)" fill="#F2D488" opacity="0.72">
+        <circle cx="0" cy="-5" r="4"/><circle cx="5" cy="0" r="4"/><circle cx="0" cy="5" r="4"/>
+        <circle cx="-5" cy="0" r="4"/><circle cx="0" cy="0" r="2.6" fill="#784612"/>
+      </g>
+  </g>
+  <text x="400" y="716" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="42" font-weight="800" fill="#ffffff">Kurtis</text>
+</svg>

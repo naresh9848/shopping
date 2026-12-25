@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="Embroidered Potli Bag - Gold">
+  <title>Embroidered Potli Bag - Gold</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#faf7f3"/><stop offset="1" stop-color="#f5eed8"/>
+    </linearGradient>
+    <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.6" fill="#7d6418" opacity="0.14"/>
+    </pattern>
+    
+    <linearGradient id="prod" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d7ba5f"/><stop offset="0.52" stop-color="#c9a227"/><stop offset="1" stop-color="#a1821f"/>
+    </linearGradient>
+    <linearGradient id="prod2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e5d297"/><stop offset="1" stop-color="#c19c25"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <rect width="800" height="800" fill="url(#dots)"/>
+  <circle cx="400" cy="372" r="296" fill="#ffffff" opacity="0.62"/>
+  <circle cx="400" cy="372" r="296" fill="none" stroke="#7d6418" stroke-width="2.5" opacity="0.16"/>
+  <circle cx="400" cy="372" r="338" fill="none" stroke="#7d6418" stroke-width="2" stroke-dasharray="4 16" opacity="0.2"/>
+  <circle cx="128" cy="140" r="76" fill="#c9a227" opacity="0.14"/>
+  <circle cx="682" cy="646" r="112" fill="#c9a227" opacity="0.12"/>
+  <ellipse cx="400" cy="672" rx="156" ry="15" fill="#7d6418" opacity="0.09"/>
+  
+    <g transform="translate(662 138)">
+      <circle cx="5" cy="8" r="54" fill="#0f172a" opacity="0.12"/>
+      <circle cx="0" cy="0" r="54" fill="#ffffff"/>
+      <circle cx="0" cy="0" r="43" fill="#c9a227" stroke="#7d6418" stroke-width="3"/>
+      <ellipse cx="-13" cy="-15" rx="17" ry="10" fill="#ffffff" opacity="0.3" transform="rotate(-30 -13 -15)"/>
+    </g>
+  <g transform="translate(382 392) rotate(-6) scale(1.04)">
+    <path d="M -74 -170 Q 0 -262 74 -170" fill="none" stroke="#F2D488" stroke-width="11" stroke-linecap="round"/>
+    <path d="M -64 -132 Q 0 -162 64 -132 L 82 -94 Q 0 -68 -82 -94 Z" fill="url(#prod2)" stroke="#7d6418" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M -112 -64 Q -152 28 -118 110 Q -66 182 0 190 Q 66 182 118 110 Q 152 28 112 -64 Q 0 -88 -112 -64 Z"
+          fill="url(#prod)" stroke="#7d6418" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M -104 52 Q 0 112 104 52" fill="none" stroke="#F2D488" stroke-width="7" opacity="0.9"/>
+    <path d="M -112 86 Q 0 150 112 86" fill="none" stroke="#F2D488" stroke-width="4" opacity="0.75" stroke-dasharray="10 8"/>
+    <circle cx="-58" cy="14" r="9" fill="none" stroke="#F2D488" stroke-width="3.5"/><circle cx="-58" cy="14" r="3.5" fill="#F2D488"/><circle cx="0" cy="40" r="9" fill="none" stroke="#F2D488" stroke-width="3.5"/><circle cx="0" cy="40" r="3.5" fill="#F2D488"/><circle cx="58" cy="14" r="9" fill="none" stroke="#F2D488" stroke-width="3.5"/><circle cx="58" cy="14" r="3.5" fill="#F2D488"/><circle cx="-30" cy="108" r="9" fill="none" stroke="#F2D488" stroke-width="3.5"/><circle cx="-30" cy="108" r="3.5" fill="#F2D488"/><circle cx="30" cy="108" r="9" fill="none" stroke="#F2D488" stroke-width="3.5"/><circle cx="30" cy="108" r="3.5" fill="#F2D488"/><circle cx="0" cy="-22" r="9" fill="none" stroke="#F2D488" stroke-width="3.5"/><circle cx="0" cy="-22" r="3.5" fill="#F2D488"/>
+    <path d="M -74 -98 Q 0 -74 74 -98" fill="none" stroke="#735c16" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="0" cy="-86" r="12" fill="#F2D488" stroke="#7d6418" stroke-width="3"/>
+    <path d="M 0 -80 Q -26 -52 -46 -64 M 0 -80 Q 26 -52 46 -64" fill="none" stroke="#F2D488" stroke-width="5" stroke-linecap="round"/>
+    <path d="M -12 -74 Q -26 -28 -30 14 M 12 -74 Q 26 -28 30 14" fill="none" stroke="#F2D488" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="-30" cy="24" r="8" fill="#F2D488"/><circle cx="30" cy="24" r="8" fill="#F2D488"/>
+  </g>
+</svg>
